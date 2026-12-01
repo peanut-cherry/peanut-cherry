@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="244" viewBox="0 0 760 244" role="img" aria-labelledby="title">
+<title id="title">픽셀 별지도와 초록 레이더가 있는 우주선 관제 화면</title>
+<defs>
+  <pattern id="grid" width="16" height="16" patternUnits="userSpaceOnUse"><path d="M16 0H0V16" fill="none" stroke="#153a33"/></pattern>
+  <pattern id="scan" width="4" height="4" patternUnits="userSpaceOnUse"><path d="M0 3h4" stroke="#000" opacity=".16"/></pattern>
+  <linearGradient id="beam" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#38fa88" stop-opacity=".07"/><stop offset="1" stop-color="#38fa88" stop-opacity=".34"/></linearGradient>
+</defs>
+<rect width="760" height="244" rx="12" fill="#071613"/>
+<rect x="10" y="10" width="740" height="224" rx="7" fill="#0a201b" stroke="#2c6351"/>
+<path d="M26 47H734M26 201H734" stroke="#2c6351"/>
+<g font-family="monospace" fill="#a3ffb0" font-size="14" letter-spacing="1.5">
+  <text x="42" y="34">PEANUT-CHERRY / MISSION CONTROL</text>
+  <text x="42" y="222" fill="#79c49f" font-size="11">STAR MAP</text>
+  <text x="472" y="222" fill="#79c49f" font-size="11">RADAR</text>
+</g>
+<g fill="#9dffae"><rect x="27" y="25" width="7" height="7"/><rect x="705" y="26" width="7" height="7"/><rect x="718" y="26" width="7" height="7" opacity=".6"/></g>
+<rect x="26" y="55" width="418" height="137" fill="url(#grid)" stroke="#244f41"/>
+<path d="M54 146L123 108L200 123L245 91L314 76L382 66" fill="none" stroke="#66ce94" stroke-dasharray="4 4"/>
+<g fill="#a3ffb0"><path d="M50 145h9v3h-9z M53 142h3v9h-3z"/></g><g fill="#448b73"><rect x="83" y="80" width="3" height="3"/></g><g fill="#448b73"><rect x="123" y="108" width="3" height="3"/></g><g fill="#448b73"><rect x="162" y="65" width="3" height="3"/></g><g fill="#a3ffb0"><path d="M196 122h9v3h-9z M199 119h3v9h-3z"/></g><g fill="#448b73"><rect x="245" y="91" width="3" height="3"/></g><g fill="#448b73"><rect x="270" y="154" width="3" height="3"/></g><g fill="#448b73"><rect x="314" y="76" width="3" height="3"/></g><g fill="#a3ffb0"><path d="M348 116h9v3h-9z M351 113h3v9h-3z"/></g><g fill="#448b73"><rect x="382" y="66" width="3" height="3"/></g><g fill="#448b73"><rect x="98" y="175" width="3" height="3"/></g><g fill="#448b73"><rect x="183" y="172" width="3" height="3"/></g><g fill="#a3ffb0"><path d="M216 149h9v3h-9z M219 146h3v9h-3z"/></g><g fill="#448b73"><rect x="331" y="173" width="3" height="3"/></g><g fill="#448b73"><rect x="285" y="101" width="3" height="3"/></g><g fill="#448b73"><rect x="144" y="141" width="3" height="3"/></g><g fill="#a3ffb0"><path d="M366 147h9v3h-9z M369 144h3v9h-3z"/></g>
+<path d="M390 156h16v3h4v5h5v10h-5v-4h-4v4h-4v-4h-8v4h-4v-4h-4v4h-5v-10h5v-5h4z" fill="#a3ffb0"/>
+<path d="M390 163h4v4h-4zm12 0h4v4h-4z" fill="#0a201b"/>
+<rect x="456" y="55" width="278" height="137" fill="url(#grid)" stroke="#244f41"/>
+<g fill="none" stroke="#397e60"><circle cx="595" cy="123" r="60"/><circle cx="595" cy="123" r="42"/><circle cx="595" cy="123" r="22"/><path d="M535 123h120m-60-60v120" stroke-dasharray="3 3"/></g>
+<path d="M595 123L595 63A60 60 0 0 1 642 86Z" fill="url(#beam)"/>
+<path d="M595 123l47-37" stroke="#82ffa3" stroke-width="2"/>
+<g fill="#baffab"><rect x="592" y="120" width="6" height="6"/><rect x="610" y="76" width="5" height="5"/><rect x="626" y="96" width="6" height="6"/><rect x="564" y="135" width="4" height="4" opacity=".65"/></g>
+<rect x="11" y="11" width="738" height="222" rx="7" fill="url(#scan)" pointer-events="none"/>
+</svg>
