@@ -6,40 +6,56 @@
 
 ---
 
-### 🛰️ 기술 스택
+<h3 align="center">🛰️ 기술 스택</h3>
 
-**웹 서비스**
-
-<p>
+<p align="center">
+  <strong>프론트엔드</strong><br>
   <img src="https://img.shields.io/badge/React-0D546C?style=for-the-badge&amp;logo=react&amp;logoColor=white" alt="React">
   <img src="https://img.shields.io/badge/TypeScript-275DA5?style=for-the-badge&amp;logo=typescript&amp;logoColor=white" alt="TypeScript">
   <img src="https://img.shields.io/badge/Vue.js-227758?style=for-the-badge&amp;logo=vuedotjs&amp;logoColor=white" alt="Vue.js">
   <img src="https://img.shields.io/badge/JavaScript-654C12?style=for-the-badge&amp;logo=javascript&amp;logoColor=white" alt="JavaScript">
-  <img src="https://img.shields.io/badge/Supabase-176C50?style=for-the-badge&amp;logo=supabase&amp;logoColor=white" alt="Supabase">
 </p>
 
-**AI · 데이터**
+<p align="center">
+  <strong>백엔드 · 데이터베이스</strong><br>
+  <img src="https://img.shields.io/badge/Supabase-176C50?style=for-the-badge&amp;logo=supabase&amp;logoColor=white" alt="Supabase">
+  <img src="https://img.shields.io/badge/SQLite-24566E?style=for-the-badge&amp;logo=sqlite&amp;logoColor=white" alt="SQLite">
+</p>
 
-<p>
+<p align="center">
+  <strong>AI · 데이터</strong><br>
   <img src="https://img.shields.io/badge/Python-2D5C8B?style=for-the-badge&amp;logo=python&amp;logoColor=white" alt="Python">
   <img src="https://img.shields.io/badge/LangGraph-485289?style=for-the-badge&amp;logo=langgraph&amp;logoColor=white" alt="LangGraph">
   <img src="https://img.shields.io/badge/Chroma-683F82?style=for-the-badge" alt="Chroma">
-  <img src="https://img.shields.io/badge/SQLite-24566E?style=for-the-badge&amp;logo=sqlite&amp;logoColor=white" alt="SQLite">
   <img src="https://img.shields.io/badge/Streamlit-A63149?style=for-the-badge&amp;logo=streamlit&amp;logoColor=white" alt="Streamlit">
   <img src="https://img.shields.io/badge/Apache_ECharts-972B53?style=for-the-badge&amp;logo=apacheecharts&amp;logoColor=white" alt="Apache ECharts">
 </p>
 
-### 🚀 대표 프로젝트
+<h3 align="center">🚀 대표 프로젝트</h3>
 
-| 프로젝트 | 만든 것 |
-| --- | --- |
-| [**SSAFY SIGNAL**](https://github.com/peanut-cherry/portfolio/tree/master/projects/ssafy-signal) | 픽셀 행성을 탐험하며 다른 반 참가자와 익명으로 매칭되고 채팅하는 캠퍼스 행사 서비스 |
-| [**Medicine Search**](https://github.com/peanut-cherry/portfolio/tree/master/projects/medicine-rag) | 식약처 자료를 검색해 의약품 질문에 답하고 근거 원문을 보여주는 RAG 서비스 |
-| [**생태로운**](https://github.com/peanut-cherry/portfolio/tree/master/projects/observation-planner) | 생물 관찰 기록과 날씨를 비교해 방문 계획을 세우는 서비스 |
-| [**의료 이용 기록 탐색기**](https://github.com/peanut-cherry/portfolio/tree/master/projects/healthcare-record-explorer) | 진료 기록을 차트로 비교하고 차트를 게시글에 첨부하는 대시보드 |
+<p align="center">
+  <a href="https://github.com/peanut-cherry/portfolio/tree/master/projects/ssafy-signal"><strong>SSAFY SIGNAL</strong></a><br>
+  픽셀 행성을 탐험하며 다른 반 참가자와 익명으로 매칭되고 채팅하는 캠퍼스 행사 서비스
+</p>
 
-### 🪐 포트폴리오
+<p align="center">
+  <a href="https://github.com/peanut-cherry/portfolio/tree/master/projects/medicine-rag"><strong>Medicine Search</strong></a><br>
+  식약처 자료를 검색해 의약품 질문에 답하고 근거 원문을 보여주는 RAG 서비스
+</p>
 
-<a href="https://github.com/peanut-cherry/portfolio"><img src="https://img.shields.io/badge/PROJECT_PORTFOLIO-6946A3?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="프로젝트 포트폴리오"></a>
+<p align="center">
+  <a href="https://github.com/peanut-cherry/portfolio/tree/master/projects/observation-planner"><strong>생태로운</strong></a><br>
+  생물 관찰 기록과 날씨를 비교해 방문 계획을 세우는 서비스
+</p>
 
-프로젝트별 주요 기능과 맡은 역할을 정리했어요.
+<p align="center">
+  <a href="https://github.com/peanut-cherry/portfolio/tree/master/projects/healthcare-record-explorer"><strong>의료 이용 기록 탐색기</strong></a><br>
+  진료 기록을 차트로 비교하고 차트를 게시글에 첨부하는 대시보드
+</p>
+
+<h3 align="center">🪐 포트폴리오</h3>
+
+<p align="center">
+  <a href="https://github.com/peanut-cherry/portfolio"><img src="https://img.shields.io/badge/PROJECT_PORTFOLIO-6946A3?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="프로젝트 포트폴리오"></a><br>
+  프로젝트별 주요 기능과 맡은 역할을 정리했어요.
+</p>
