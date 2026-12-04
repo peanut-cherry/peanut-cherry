@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="210" viewBox="0 0 760 210" role="img" aria-labelledby="title">
+<title id="title">peanut-cherry, 픽셀 행성과 별이 떠 있는 우주</title>
+<defs>
+  <linearGradient id="sky" x2="100%" y2="100%"><stop stop-color="#11132d"/><stop offset="1" stop-color="#30214d"/></linearGradient>
+  <linearGradient id="wave"><stop stop-color="#4b327a"/><stop offset="1" stop-color="#643964"/></linearGradient>
+  <clipPath id="frame"><rect width="760" height="210" rx="16"/></clipPath>
+</defs>
+<g clip-path="url(#frame)">
+  <rect width="760" height="210" fill="url(#sky)"/>
+  <g fill="#dac7ff" opacity=".65"><rect x="35" y="33" width="3" height="3"/><rect x="73" y="84" width="4" height="4"/><rect x="118" y="41" width="2" height="2"/><rect x="152" y="113" width="3" height="3"/><rect x="193" y="55" width="4" height="4"/><rect x="224" y="27" width="2" height="2"/><rect x="284" y="104" width="2" height="2"/><rect x="339" y="33" width="3" height="3"/><rect x="414" y="122" width="3" height="3"/><rect x="466" y="29" width="3" height="3"/><rect x="520" y="105" width="3" height="3"/><rect x="565" y="43" width="5" height="5"/><rect x="593" y="131" width="2" height="2"/><rect x="640" y="37" width="3" height="3"/><rect x="690" y="79" width="4" height="4"/><rect x="727" y="31" width="3" height="3"/><rect x="710" y="128" width="2" height="2"/></g>
+  <path d="M0 155C141 111 199 203 344 178S580 110 760 157V210H0Z" fill="#7660b1" opacity=".32"/>
+  <path d="M0 185C134 159 203 210 355 194S601 142 760 174V210H0Z" fill="url(#wave)"/>
+  <path d="M598 62h36v6h12v9h7v22h-7v10h-12v6h-36v-6h-12V99h-7V77h7v-9h12Z" fill="#aa8df2"/>
+  <path d="M586 79h60v7h-60zm5 18h55v7h-55z" fill="#8467cc"/>
+  <path d="M564 103h22v-5h19v-6h21v-6h21v-6h21v6h-17v6h-21v6h-21v6h-22v5h-23z" fill="#f9bfdf"/>
+  <path d="M110 75h4v6h6v4h-6v6h-4v-6h-6v-4h6z M675 102h4v6h6v4h-6v6h-4v-6h-6v-4h6z" fill="#bff9c8"/>
+  <text x="367" y="104" text-anchor="middle" fill="#fbf3ff" font-size="44" font-weight="700" font-family="ui-monospace, Consolas, monospace">peanut-cherry</text>
+</g>
+</svg>
