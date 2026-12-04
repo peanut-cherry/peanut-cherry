@@ -6,6 +6,10 @@
 
 <h1 align="center"><a href="https://github.com/peanut-cherry/portfolio">🪐 포트폴리오</a></h1>
 
+<p align="center">
+  <a href="https://github.com/peanut-cherry/portfolio"><img src="https://img.shields.io/badge/PROJECT_PORTFOLIO-6946A3?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="프로젝트 포트폴리오"></a>
+</p>
+
 <p align="center">프로젝트별 주요 기능과 맡은 역할을 정리했어요.</p>
 
 ---
