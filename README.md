@@ -4,6 +4,10 @@
 
 <h2 align="center">우주정복중...</h2>
 
+<h1 align="center"><a href="https://github.com/peanut-cherry/portfolio">🪐 포트폴리오</a></h1>
+
+<p align="center">프로젝트별 주요 기능과 맡은 역할을 정리했어요.</p>
+
 ---
 
 <h3 align="center">🛰️ 기술 스택</h3>
@@ -33,29 +37,26 @@
 
 <h3 align="center">🚀 대표 프로젝트</h3>
 
-<p align="center">
-  <a href="https://github.com/peanut-cherry/portfolio/tree/master/projects/ssafy-signal"><strong>SSAFY SIGNAL</strong></a><br>
-  픽셀 행성을 탐험하며 다른 반 참가자와 익명으로 매칭되고 채팅하는 캠퍼스 행사 서비스
-</p>
-
-<p align="center">
-  <a href="https://github.com/peanut-cherry/portfolio/tree/master/projects/medicine-rag"><strong>Medicine Search</strong></a><br>
-  식약처 자료를 검색해 의약품 질문에 답하고 근거 원문을 보여주는 RAG 서비스
-</p>
-
-<p align="center">
-  <a href="https://github.com/peanut-cherry/portfolio/tree/master/projects/observation-planner"><strong>생태로운</strong></a><br>
-  생물 관찰 기록과 날씨를 비교해 방문 계획을 세우는 서비스
-</p>
-
-<p align="center">
-  <a href="https://github.com/peanut-cherry/portfolio/tree/master/projects/healthcare-record-explorer"><strong>의료 이용 기록 탐색기</strong></a><br>
-  진료 기록을 차트로 비교하고 차트를 게시글에 첨부하는 대시보드
-</p>
-
-<h3 align="center">🪐 포트폴리오</h3>
-
-<p align="center">
-  <a href="https://github.com/peanut-cherry/portfolio"><img src="https://img.shields.io/badge/PROJECT_PORTFOLIO-6946A3?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="프로젝트 포트폴리오"></a><br>
-  프로젝트별 주요 기능과 맡은 역할을 정리했어요.
-</p>
+<table align="center">
+  <thead>
+    <tr><th scope="col">프로젝트</th><th scope="col">만든 것</th></tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><a href="https://github.com/peanut-cherry/portfolio/tree/master/projects/ssafy-signal"><strong>SSAFY SIGNAL</strong></a></td>
+      <td>픽셀 행성을 탐험하며 다른 반 참가자와 익명으로 매칭되고 채팅하는 캠퍼스 행사 서비스</td>
+    </tr>
+    <tr>
+      <td><a href="https://github.com/peanut-cherry/portfolio/tree/master/projects/medicine-rag"><strong>Medicine Search</strong></a></td>
+      <td>식약처 자료를 검색해 의약품 질문에 답하고 근거 원문을 보여주는 RAG 서비스</td>
+    </tr>
+    <tr>
+      <td><a href="https://github.com/peanut-cherry/portfolio/tree/master/projects/observation-planner"><strong>생태로운</strong></a></td>
+      <td>생물 관찰 기록과 날씨를 비교해 방문 계획을 세우는 서비스</td>
+    </tr>
+    <tr>
+      <td><a href="https://github.com/peanut-cherry/portfolio/tree/master/projects/healthcare-record-explorer"><strong>의료 이용 기록 탐색기</strong></a></td>
+      <td>진료 기록을 차트로 비교하고 차트를 게시글에 첨부하는 대시보드</td>
+    </tr>
+  </tbody>
+</table>
