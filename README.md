@@ -10,7 +10,7 @@
   <a href="https://github.com/peanut-cherry/portfolio"><img src="https://img.shields.io/badge/PROJECT_PORTFOLIO-6946A3?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="프로젝트 포트폴리오"></a>
 </p>
 
-<p align="center">프로젝트별 주요 기능과 맡은 역할을 정리했어요.</p>
+<p align="center">프로젝트별로 맡은 역할과 실제 실행 화면을 볼 수 있어요.</p>
 
 ---
 
@@ -39,28 +39,34 @@
   <img src="https://img.shields.io/badge/Apache_ECharts-972B53?style=for-the-badge&amp;logo=apacheecharts&amp;logoColor=white" alt="Apache ECharts">
 </p>
 
+---
+
 <h3 align="center">🚀 대표 프로젝트</h3>
 
 <table align="center">
   <thead>
-    <tr><th scope="col">프로젝트</th><th scope="col">만든 것</th></tr>
+    <tr><th scope="col">프로젝트</th><th scope="col">만든 것</th><th scope="col" align="center">실행 화면</th></tr>
   </thead>
   <tbody>
     <tr>
       <td><a href="https://github.com/peanut-cherry/portfolio/tree/master/projects/ssafy-signal"><strong>SSAFY SIGNAL</strong></a></td>
       <td>픽셀 행성을 탐험하며 다른 반 참가자와 익명으로 매칭되고 채팅하는 캠퍼스 행사 서비스</td>
+      <td align="center"><a href="https://github.com/peanut-cherry/portfolio/blob/master/projects/ssafy-signal/walkthrough.pdf"><img src="https://img.shields.io/badge/PDF-6946A3?style=for-the-badge" alt="SSAFY SIGNAL 실행 화면 PDF"></a></td>
     </tr>
     <tr>
       <td><a href="https://github.com/peanut-cherry/portfolio/tree/master/projects/medicine-rag"><strong>Medicine Search</strong></a></td>
       <td>식약처 자료를 검색해 의약품 질문에 답하고 근거 원문을 보여주는 RAG 서비스</td>
+      <td align="center"><a href="https://github.com/peanut-cherry/portfolio/blob/master/projects/medicine-rag/walkthrough.pdf"><img src="https://img.shields.io/badge/PDF-0B7268?style=for-the-badge" alt="Medicine Search 실행 화면 PDF"></a></td>
     </tr>
     <tr>
       <td><a href="https://github.com/peanut-cherry/portfolio/tree/master/projects/observation-planner"><strong>생태로운</strong></a></td>
       <td>생물 관찰 기록과 날씨를 비교해 방문 계획을 세우는 서비스</td>
+      <td align="center"><a href="https://github.com/peanut-cherry/portfolio/blob/master/projects/observation-planner/walkthrough.pdf"><img src="https://img.shields.io/badge/PDF-2C654A?style=for-the-badge" alt="생태로운 실행 화면 PDF"></a></td>
     </tr>
     <tr>
       <td><a href="https://github.com/peanut-cherry/portfolio/tree/master/projects/healthcare-record-explorer"><strong>의료 이용 기록 탐색기</strong></a></td>
       <td>진료 기록을 차트로 비교하고 차트를 게시글에 첨부하는 대시보드</td>
+      <td align="center"><a href="https://github.com/peanut-cherry/portfolio/blob/master/projects/healthcare-record-explorer/walkthrough.pdf"><img src="https://img.shields.io/badge/PDF-375B92?style=for-the-badge" alt="의료 이용 기록 탐색기 실행 화면 PDF"></a></td>
     </tr>
   </tbody>
 </table>
