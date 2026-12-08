@@ -48,11 +48,11 @@
     테스트 학번 <code>1620000</code> · 이름 <code>김싸피</code>
   </td>
   <td width="50%" valign="top">
-    <a href="https://github.com/peanut-cherry/portfolio/tree/master/projects/medicine-rag"><img src="./assets/medicine-rag.jpg" width="420" alt="Medicine Search 실제 실행 화면"></a><br>
+    <a href="https://peanut-cherry.github.io/portfolio/medicine-search/"><img src="./assets/medicine-rag.jpg" width="420" alt="Medicine Search 실제 실행 화면"></a><br>
     <a href="https://github.com/peanut-cherry/portfolio/tree/master/projects/medicine-rag"><strong>Medicine Search</strong></a><br>
     식약처 자료를 검색해 의약품 질문에 답하고 근거 원문을 보여주는 RAG 서비스<br><br>
     <code>Python · LangGraph · Chroma · Streamlit</code><br><br>
-    <a href="https://github.com/peanut-cherry/portfolio/blob/master/projects/medicine-rag/walkthrough.pdf">실행 화면 PDF</a>
+    <a href="https://peanut-cherry.github.io/portfolio/medicine-search/"><strong>공개 사이트 열기</strong></a>
   </td>
 </tr>
 </table>
