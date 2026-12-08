@@ -40,11 +40,12 @@
 <table align="center">
 <tr>
   <td width="50%" valign="top">
-    <a href="https://github.com/peanut-cherry/portfolio/tree/master/projects/ssafy-signal"><img src="./assets/ssafy-signal.jpg" width="420" alt="SSAFY SIGNAL 실제 실행 화면"></a><br>
+    <a href="https://ssafy-signal-playground-run.choinahyun1014.chatgpt.site/?test=1"><img src="./assets/ssafy-signal.jpg" width="420" alt="SSAFY SIGNAL 실제 실행 화면"></a><br>
     <a href="https://github.com/peanut-cherry/portfolio/tree/master/projects/ssafy-signal"><strong>SSAFY SIGNAL</strong></a><br>
     픽셀 행성을 탐험하며 다른 반 참가자와 익명으로 매칭되고 채팅하는 캠퍼스 행사 서비스<br><br>
     <code>React · TypeScript · Supabase</code><br><br>
-    <a href="https://github.com/peanut-cherry/portfolio/blob/master/projects/ssafy-signal/walkthrough.pdf">실행 화면 PDF</a>
+    <a href="https://ssafy-signal-playground-run.choinahyun1014.chatgpt.site/?test=1"><strong>테스트 사이트 열기</strong></a><br>
+    테스트 학번 <code>1620000</code> · 이름 <code>김싸피</code>
   </td>
   <td width="50%" valign="top">
     <a href="https://github.com/peanut-cherry/portfolio/tree/master/projects/medicine-rag"><img src="./assets/medicine-rag.jpg" width="420" alt="Medicine Search 실제 실행 화면"></a><br>
